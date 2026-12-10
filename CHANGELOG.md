@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.2](https://github.com/zackwag/remindersync/compare/v0.5.1...v0.5.2) (2026-12-10)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump the minor-and-patch group with 2 updates ([#32](https://github.com/zackwag/remindersync/issues/32)) ([ceacd77](https://github.com/zackwag/remindersync/commit/ceacd7766c0390665f3c5c4e84b9f7b335c4fc8e))
+
 ## [0.5.1](https://github.com/zackwag/remindersync/compare/v0.5.0...v0.5.1) (2026-11-03)
 
 
