@@ -55,7 +55,7 @@ go test -race ./...
 - `internal/credentials/`: Keychain storage.
 - `internal/e2e/`: the integration test.
 - `packaging/`: `Info.plist`, entitlements and the app icon. `make-icon.swift` draws the icon, and `scripts/make-icon.sh` regenerates `AppIcon.icns`.
-- `scripts/`: `build-app.sh` (universal binary, bundle, signing), `make-icon.sh`, and `configure-repo.sh` (GitHub repo settings).
+- `scripts/`: `build-app.sh` (universal binary, bundle, signing) and `make-icon.sh`.
 - `docs/design.md`: the design.
 
 ## Conventions
