@@ -3,9 +3,9 @@ module github.com/zackwag/remindersync
 go 1.27.3
 
 require (
-	github.com/BRO3886/go-eventkit v0.16.0
+	github.com/BRO3886/go-eventkit v0.18.0
 	github.com/BurntSushi/toml v1.6.0
-	github.com/zalando/go-keyring v0.2.8
+	github.com/zalando/go-keyring v0.2.9
 	golang.org/x/sys v0.51.0
 	modernc.org/sqlite v1.64.0
 )
