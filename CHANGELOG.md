@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.4](https://github.com/zackwag/remindersync/compare/v0.5.3...v0.5.4) (2026-12-29)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump github.com/BRO3886/go-eventkit ([ae33d49](https://github.com/zackwag/remindersync/commit/ae33d49517c1d04df36f001a58960a0ac3158afb))
+* **deps:** bump github.com/BRO3886/go-eventkit from 0.18.0 to 0.19.0 in the minor-and-patch group ([#41](https://github.com/zackwag/remindersync/issues/41)) ([ae33d49](https://github.com/zackwag/remindersync/commit/ae33d49517c1d04df36f001a58960a0ac3158afb))
+
 ## [0.5.3](https://github.com/zackwag/remindersync/compare/v0.5.2...v0.5.3) (2026-12-22)
 
 
